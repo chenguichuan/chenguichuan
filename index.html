@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<meta name="description" content="Guichuan's personal homepage · AI Engineer · Open Source Enthusiast" />
-<title>Guichuan · Personal Homepage</title>
+<meta name="description" content="Guichuan Chen · Independent Researcher · Computer Vision · OpenCV · Transformer · OpenVLA" />
+<title>Guichuan Chen · Independent Researcher</title>
 <script>document.documentElement.classList.replace('no-js', 'js');</script>
 <style>
   /* ============ Base variables ============ */
@@ -180,7 +180,7 @@
 
   .hero-desc {
     color: var(--muted);
-    max-width: 46ch;
+    max-width: 52ch;
     margin: 0 auto 34px;
     font-size: 16px;
   }
@@ -277,6 +277,7 @@
   }
   .about-text p { color: var(--muted); margin-bottom: 16px; }
   .about-text p:last-child { margin-bottom: 0; }
+  .about-text strong { color: var(--text); }
 
   .stats {
     display: grid;
@@ -340,6 +341,15 @@
   .contact .section-head { margin-bottom: 26px; }
   .contact .section-head p { margin-left: auto; margin-right: auto; }
 
+  .contact-email {
+    margin: 0 0 22px;
+    color: var(--muted);
+    font-size: 16px;
+  }
+  .contact-email strong { color: var(--text); }
+  .contact-email a { color: var(--accent); }
+  .contact-email a:hover { text-decoration: underline; }
+
   /* ============ Footer ============ */
   .footer {
     border-top: 1px solid var(--border);
@@ -389,7 +399,7 @@
 
   <!-- ================= Navigation ================= -->
   <nav class="nav">
-    <a href="#" class="logo">GC<span>.</span></a>
+    <a href="#" class="logo">CGC<span>.</span></a>
     <ul class="nav-links">
       <li><a href="#about">About</a></li>
       <li><a href="#skills">Skills</a></li>
@@ -403,13 +413,15 @@
     <div class="hero-content">
       <!-- To use a profile photo, replace this div with:
            <img src="./avatar.png" alt="Profile photo" class="avatar" style="object-fit:cover"> -->
-      <div class="avatar">GC</div>
+      <div class="avatar">CGC</div>
 
       <p class="hero-hi">Hi, I'm</p>
-      <h1>Guichuan</h1>
-      <p class="hero-role">I'm an <b><span class="typewriter"></span></b><span class="cursor"></span></p>
+      <h1>Guichuan Chen</h1>
+      <p class="hero-role">I'm an <b>Independent Researcher</b> · <span class="typewriter"></span><span class="cursor"></span></p>
       <p class="hero-desc">
-        I enjoy turning complex problems into simple code. I love open source, experimenting, and bringing ideas to life.
+        Independent Researcher focused on computer vision, OpenCV-based image processing,
+        Transformer / Vision Transformer models, and Vision-Language-Action (VLA) research such as OpenVLA.
+        I love open source, experimenting, and bringing ideas to life.
       </p>
 
       <div class="hero-actions">
@@ -440,10 +452,14 @@
     <div class="about-grid">
       <div class="about-text">
         <p>
-          Hello, I'm Guichuan, an AI engineer. I'm currently studying computer vision. Feel free to connect ☕
+          Hello, I'm <strong>Guichuan Chen</strong>, an <strong>Independent Researcher</strong> working on computer vision.
+          My current interests include OpenCV-based image processing, Transformer and Vision Transformer (ViT) models,
+          and Vision-Language-Action (VLA) models such as OpenVLA. I enjoy open-source development and turning
+          complex problems into simple code. Feel free to connect ☕
         </p>
       </div>
       <div class="stats">
+        <div class="stat"><strong>Independent</strong><span>Researcher</span></div>
         <div class="stat"><strong>5 Years</strong><span>Development Experience</span></div>
       </div>
     </div>
@@ -453,8 +469,8 @@
   <section id="skills" class="section reveal">
     <div class="section-head">
       <span class="eyebrow">Skills</span>
-      <h2>Tech Stack</h2>
-      <p>Technologies I use and continue to learn.</p>
+      <h2>Tech Stack &amp; Research Interests</h2>
+      <p>Technologies I use and research directions I continue to explore.</p>
     </div>
     <div class="skill-groups">
       <div class="skill-group">
@@ -487,6 +503,18 @@
           <span class="tag">Linux</span>
         </div>
       </div>
+      <div class="skill-group">
+        <h3>Computer Vision / Research</h3>
+        <div class="tags">
+          <span class="tag">OpenCV</span>
+          <span class="tag">PyTorch</span>
+          <span class="tag">Transformer</span>
+          <span class="tag">Vision Transformer (ViT)</span>
+          <span class="tag">OpenVLA</span>
+          <span class="tag">Vision-Language-Action (VLA)</span>
+          <span class="tag">Image Processing</span>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -497,6 +525,12 @@
       <h2>Get in Touch</h2>
       <p>I'm open to discussing technology, open-source collaborations, or anything interesting you're working on.</p>
     </div>
+
+    <p class="contact-email">
+      <strong>Email:</strong>
+      <a href="mailto:2579118475@qq.com">2579118475@qq.com</a>
+    </p>
+
     <div class="hero-actions">
       <a class="btn primary" href="mailto:2579118475@qq.com">Send Email</a>
       <a class="btn" href="https://github.com/" target="_blank" rel="noopener">GitHub</a>
@@ -505,7 +539,7 @@
 
   <!-- ================= Footer ================= -->
   <footer class="footer">
-    <p>© <span id="year">2025</span> Guichuan · Built with HTML &amp; CSS · Hosted on
+    <p>© <span id="year">2025</span> Guichuan Chen · Independent Researcher · Built with HTML &amp; CSS · Hosted on
       <a href="https://pages.github.com/" target="_blank" rel="noopener">GitHub Pages</a>
     </p>
   </footer>
@@ -513,7 +547,7 @@
 <script>
   /* ---------- 1. Typewriter effect ---------- */
   (function () {
-    var words = ['AI Engineer', 'Open Source Enthusiast', 'Independent Developer'];
+    var words = ['Computer Vision Researcher', 'Vision Transformer / OpenVLA Learner', 'Open Source Enthusiast'];
     var el = document.querySelector('.typewriter');
     if (!el) return;
 
